@@ -8,7 +8,7 @@
   html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#1e1e1e;color:#eee;display:flex;flex-direction:column}
   header{display:flex;align-items:center;gap:8px;padding:6px 12px;background:#252526;border-bottom:1px solid #333}
   header h1{font-size:14px;font-weight:600;margin:0;margin-right:auto}
-  #status{font-size:12px;color:#9aa;min-width:110px;text-align:right}
+  #status{font-size:12px;color:#9aa;min-width:120px;text-align:right}
   button{background:#0e639e;color:#fff;border:0;border-radius:3px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
   button:hover{background:#1177bb}
   button.sec{background:#3a3d41}
@@ -23,6 +23,7 @@
 <header>
   <h1>📄 CV Editor – Ing. Stefan Waldherr</h1>
   <span id="status">lädt…</span>
+  <button class="sec" onclick="reload()" title="Von Festplatte neu laden">🔄 Neu laden</button>
   <button class="sec" onclick="save()">💾 Speichern</button>
   <button class="sec" onclick="renderPreview()">👁 Vorschau</button>
   <button onclick="publish()">🚀 Veröffentlichen</button>
@@ -33,25 +34,43 @@
 </main>
 <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js"></script>
 <script>
-let editor, dirty = false;
+let editor, dirty = false, loadedMtime = null;
 require.config({ paths: { vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs' } });
 require(['vs/editor/editor.main'], function () {
   editor = monaco.editor.create(document.getElementById('editor'), {
     value: '', language: 'yaml', theme: 'vs-dark', automaticLayout: true,
     fontSize: 13, minimap: { enabled: false }, tabSize: 2, wordWrap: 'on'
   });
-  fetch('/api/cv').then(r => r.text()).then(t => {
-    editor.setValue(t); dirty = false; setStatus('geladen'); renderPreview();
-  });
-  editor.onDidChangeModelContent(() => { dirty = true; setStatus('ungespeichert ✓ '); });
+  reload();
+  editor.onDidChangeModelContent(() => { dirty = true; setStatus('ungespeichert'); });
 });
 
 function setStatus(s) { document.getElementById('status').textContent = s; }
 
+async function reload() {
+  const [txt, meta] = await Promise.all([
+    fetch('/api/cv').then(r => r.text()),
+    fetch('/api/cv-meta').then(r => r.json())
+  ]);
+  editor.setValue(txt);
+  loadedMtime = meta.mtime;
+  dirty = false;
+  setStatus('geladen');
+}
+
 async function save() {
-  setStatus('speichere…');
-  await fetch('/api/cv', { method: 'POST', body: editor.getValue() });
-  dirty = false; setStatus('gespeichert');
+  const r = await fetch('/api/cv', {
+    method: 'POST', body: editor.getValue(),
+    headers: loadedMtime != null ? { 'X-Loaded-Mtime': String(loadedMtime) } : {}
+  });
+  const j = await r.json();
+  if (j.stale) {
+    alert('⚠️ Datei wurde extern geändert (z. B. vom Agent). Speichern abgebrochen – lade neu, damit nichts überschrieben wird.');
+    await reload();
+    return;
+  }
+  if (j.ok) { loadedMtime = j.mtime; dirty = false; setStatus('gespeichert'); }
+  else setStatus('⚠ ' + (j.error || 'Fehler'));
 }
 async function renderPreview() {
   setStatus('rendere PDF…');

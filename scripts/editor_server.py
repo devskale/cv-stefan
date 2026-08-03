@@ -63,6 +63,9 @@ class H(BaseHTTPRequestHandler):
         if p == "/api/cv":
             self._bytes(200, YAML.read_bytes(), "text/plain; charset=utf-8")
             return
+        if p == "/api/cv-meta":
+            self._json(200, {"mtime": YAML.stat().st_mtime})
+            return
         if p.startswith("/preview/"):
             f = PREVIEW / p.split("/preview/", 1)[1]
             if f.exists():
@@ -77,8 +80,13 @@ class H(BaseHTTPRequestHandler):
         length = int(self.headers.get("Content-Length", 0))
         body = self.rfile.read(length).decode("utf-8") if length else ""
         if p == "/api/cv":
+            loaded = self.headers.get("X-Loaded-Mtime")
+            disk = YAML.stat().st_mtime
+            if loaded and float(loaded) != disk:
+                self._json(200, {"ok": False, "stale": True, "mtime": disk})
+                return
             YAML.write_text(body, encoding="utf-8")
-            self._json(200, {"ok": True})
+            self._json(200, {"ok": True, "mtime": disk})
             return
         if p == "/api/render":
             r = run([RC, "render", str(YAML)])

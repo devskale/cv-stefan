@@ -6,26 +6,59 @@ cv:
   website: https://waldherr-technik.at
 
   sections:
-    "Formale Qualifikation & Fachwissen":
-      - "[ ] Matura/HTL — technisches, naturwissenschaftliches, wirtschaftliches oder kommunikationstechnisches Studium von Vorteil"
-      - "[ ] Fundiertes Basiswissen/Zusatzausbildung: Klimaschutz, Mobilität, Erneuerbare Energien, Ressourcenschonung"
+    "Berufserfahrung":
+      - company: "Ing. Stefan Waldherr – HKLS Ingenieurbüro"
+        position: "Selbstständiger Ingenieur · Inhaber & Geschäftsführung"
+        start_date: 2004-09
+        end_date: present
+        location: Frauenkirchen
+        highlights:
+          - "HKLS-Planung (Heizung, Klima, Lüftung, Sanitär) und Energiekonzepte – Wärmepumpen, Solarthermie, energieeffiziente Gebäude, Klein- bis Großprojekte"
+          - "Kommunale und institutionelle Auftraggeber: Energieprojekte für Gemeinden (u. a. Kindergarten) und Pflege-/Betreuungszentren (Senecura) – Abstimmung mit Bürgermeistern, Ämtern und lokaler Politik"
+          - "Öffentlichkeitsarbeit und Bevölkerungseinbindung: Website, Blog, Hausmessen, Vorträge am WIFI, regionale Medien"
+          - "Projektabwicklung über den gesamten Lebenszyklus – inkl. Erfahrung mit Förderanträgen (Klimafonds, LEADER)"
+          - "Regionale Verwurzelung im Bezirk Neusiedl am See – aktive Vereinsmitarbeit und Netzwerke"
+      - company: "Fa. Axima (Sulzer Infra)"
+        position: "Techniker & Auftragsleiter (vormals Technischer Zeichner)"
+        start_date: 1999-07
+        end_date: 2004-07
+        location: Wien
+        highlights:
+          - "Auftragsleitung und Projektsteuerung von HKLS-Großprojekten – Budget, Termine und Qualität (Projektmanagement)"
+          - "Technische Planung und Konstruktion von Heizungs-, Klima- und Lüftungsanlagen"
+          - "Koordination mit Architekten, Fachplanern, Bauherren und Behörden (Stakeholder-Management)"
+          - "Parallele Abwicklung mehrerer Bauvorhaben – eigenverantwortlich und lösungsorientiert"
+      - company: "Fa. Beko (Leihfirma)"
+        position: "Technischer Zeichner"
+        start_date: 1998-09
+        end_date: 1999-07
+        location: Wien
+        highlights:
+          - "Erstellung von Konstruktions- und Fertigungszeichnungen für HKLS-Anlagen"
+          - "Einarbeitung in technische Normen und Planungsstandards der Gebäude- und Anlagentechnik"
 
-    "Erfahrung":
-      - "[ ] Erfahrung im Projektmanagement"
-      - "[ ] Erfahrung im Bereich Öffentlichkeitsarbeit"
-      - "[ ] Guter Einblick in die österreichische Förderlandschaft"
-      - "[ ] Erfahrung im Stakeholder-Management, bei Partizipation & Inklusion"
-      - "[ ] Erfahrungen mit Politik und öffentlicher Verwaltung auf Gemeindeebene"
+    "Ausbildung":
+      - institution: "HTBL Pinkafeld"
+        area: "Maschinenbau / Gebäudetechnik"
+        degree: "Matura (HTL-Abschluss)"
+        start_date: 1991-09
+        end_date: 1998-07
+        location: Pinkafeld
+        highlights:
+          - "Schwerpunkt Heizung, Klima, Lüftung, Sanitär (HKLS) sowie Energietechnik"
+          - "Fachliche Basis in Gebäude- und Anlagentechnik – Grundlage für Erneuerbare Energien und Energieeffizienz"
+      - institution: "Österreichisches Bundesheer"
+        area: "Grundwehrdienst"
+        start_date: 1998-08
+        end_date: 1999-04
+        location: Österreich
 
-    "Persönliche Kompetenzen":
-      - "[ ] Durchsetzungsvermögen und Verhandlungsgeschick"
-      - "[ ] Hohe Präsentations- und Kommunikationsfähigkeiten"
-      - "[ ] Hands-on-Mentalität"
-      - "[ ] Regionale Verbundenheit, sehr gute Regionskenntnisse"
-      - "[ ] Selbstständige, eigenverantwortliche Aufgabenausführung"
+    "Persönlich":
+      - "Österreichische Staatsbürgerschaft"
+      - "Führerschein B, C, F"
 
 design:
-  theme: classic
+  theme: engineeringresumes
 
 locale:
   language: german
