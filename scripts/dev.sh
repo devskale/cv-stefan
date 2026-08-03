@@ -1,15 +1,25 @@
 #!/usr/bin/env bash
-# Lokaler Dev-Preview: theme-getreues PDF + HTML-Link, Auto-Reload bei Änderung.
-# Nutzung:  scripts/dev.sh      →  http://localhost:8090
+# Lokaler Dev-Preview: theme-getreues PDF, EINE Instanz, fester Port 8090.
+# Startet/ersetzt automatisch eine vorherige Instanz (keine Zombies).
+# Nutzung:  scripts/dev.sh   →  http://localhost:8090    (Stop: Ctrl+C oder scripts/stop.sh)
 set -euo pipefail
 ROOT="$(git rev-parse --show-toplevel)"
 cd "$ROOT"
+PORT=8090
 PREVIEW="$ROOT/.preview"
+PIDFILE="$PREVIEW/dev.pid"
+
+# --- vorherige Instanz sauber beenden ---
+[ -f "$PIDFILE" ] && kill "$(cat "$PIDFILE")" 2>/dev/null || true
+pkill -f "onchange.*Stefan_Waldherr_CV" 2>/dev/null || true
+command -v lsof >/dev/null && lsof -ti tcp:"$PORT" 2>/dev/null | xargs kill 2>/dev/null || true
+sleep 1
+
 mkdir -p "$PREVIEW"
 chmod +x scripts/_preview.sh
 ./scripts/_preview.sh
 
-# Landing-Seite: PDF (theme-getreu) einbetten + Link zur HTML-Inhaltsversion
+# Landing-Seite: PDF (theme-getreu) + Link zur HTML-Inhaltsversion
 cat > "$PREVIEW/index.html" <<'HTML'
 <!doctype html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -28,8 +38,11 @@ cat > "$PREVIEW/index.html" <<'HTML'
 </body></html>
 HTML
 
-echo "▶  http://localhost:8090   (theme-getreue PDF-Vorschau · YAML/Template ändern → Auto-Reload)"
+echo "▶  http://localhost:$PORT   (theme-getreue PDF · EINE Instanz · Stop: Ctrl+C)"
 npx --yes onchange "src/Stefan_Waldherr_CV.yaml" "src/markdown/" -- ./scripts/_preview.sh &
 WATCH=$!
-trap 'kill $WATCH 2>/dev/null' EXIT
-npx --yes live-server --port=8090 "$PREVIEW"
+npx --yes live-server --port="$PORT" "$PREVIEW" &
+SERVER=$!
+echo "$SERVER" > "$PIDFILE"
+trap 'kill $WATCH $SERVER 2>/dev/null; rm -f "$PIDFILE"' EXIT
+wait "$SERVER"
