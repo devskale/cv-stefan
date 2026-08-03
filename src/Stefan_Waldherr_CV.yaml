@@ -26,3 +26,6 @@ cv:
 
 design:
   theme: classic
+
+locale:
+  language: german
