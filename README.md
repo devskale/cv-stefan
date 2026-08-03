@@ -16,7 +16,7 @@ cv-stefan/
 ├── scripts/
 │   ├── dev.sh                       # lokaler Preview-Server (Auto-Reload)
 │   └── publish.sh                   # PDF+DOCX bauen, commit, push -> live
-└── private/                         # (Symlink) private Notizen – NICHT committed
+└── private/                         # lokale Notizen/Referenzen – NICHT committed (gitignored)
 ```
 
 ## Lokal entwickeln
@@ -44,12 +44,12 @@ cd cv-stefan
 
 ## Private Notizen / Referenzen
 
-Private Docs (Notizen, Leitfaden, Zeugnisse) liegen **nicht** in diesem public Repo,
-sondern im privaten `configs`-Repo unter `~/configs/cv-stefan/`.
-Für bequemen Zugriff beim Entwickeln: Symlink `private/` (in `.gitignore`).
+Private Docs (Notizen, Leitfaden, Zeugnisse) liegen lokal im Ordner `private/`,
+der via `.gitignore` (**nicht** im public Repo) gehalten wird.
+So sind Referenzdokumente beim Entwickeln griffbereit, werden aber nie gepublished.
 
 ```bash
-ln -s ~/configs/cv-stefan private
+mkdir -p private        # bleibt lokal, nicht committed
 ```
 
 ## Später: Custom Domain
