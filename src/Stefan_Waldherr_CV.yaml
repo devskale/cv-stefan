@@ -5,5 +5,24 @@ cv:
   phone: "+43 664 5225 485"
   website: https://waldherr-technik.at
 
+  sections:
+    "Formale Qualifikation & Fachwissen":
+      - "[ ] Matura/HTL — technisches, naturwissenschaftliches, wirtschaftliches oder kommunikationstechnisches Studium von Vorteil"
+      - "[ ] Fundiertes Basiswissen/Zusatzausbildung: Klimaschutz, Mobilität, Erneuerbare Energien, Ressourcenschonung"
+
+    "Erfahrung":
+      - "[ ] Erfahrung im Projektmanagement"
+      - "[ ] Erfahrung im Bereich Öffentlichkeitsarbeit"
+      - "[ ] Guter Einblick in die österreichische Förderlandschaft"
+      - "[ ] Erfahrung im Stakeholder-Management, bei Partizipation & Inklusion"
+      - "[ ] Erfahrungen mit Politik und öffentlicher Verwaltung auf Gemeindeebene"
+
+    "Persönliche Kompetenzen":
+      - "[ ] Durchsetzungsvermögen und Verhandlungsgeschick"
+      - "[ ] Hohe Präsentations- und Kommunikationsfähigkeiten"
+      - "[ ] Hands-on-Mentalität"
+      - "[ ] Regionale Verbundenheit, sehr gute Regionskenntnisse"
+      - "[ ] Selbstständige, eigenverantwortliche Aufgabenausführung"
+
 design:
   theme: classic
