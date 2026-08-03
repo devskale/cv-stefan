@@ -1,58 +1,43 @@
 # cv-stefan — Lebenslauf Ing. Stefan Waldherr
 
-Öffentliche Lebenslauf-Seite (GitHub Pages) **und** Dev-Repo zugleich.
-`index.html` am Root ist gleichzeitig Quelle und ausgelieferte Datei.
+CV als **YAML**, gerendert mit **[RenderCV](https://rendercv.com)** (Typst-Engine).
+Auf jeden `git push` baut eine GitHub Action PDF + HTML und deployed zur Live-Site.
 
  🔗 **Live:** https://devskale.github.io/cv-stefan/
- 📄 [PDF](Stefan-Waldherr-Lebenslauf.pdf) · [DOCX](Stefan-Waldherr-Lebenslauf.docx)
+ 📄 **PDF:** https://devskale.github.io/cv-stefan/Stefan-Waldherr-Lebenslauf.pdf
 
 ## Struktur
 
 ```
 cv-stefan/
-├── index.html                       # EDIT HIER — wird direkt ausgeliefert
-├── Stefan-Waldherr-Lebenslauf.pdf   # generiert (publish.sh)
-├── Stefan-Waldherr-Lebenslauf.docx  # generiert (publish.sh)
-├── scripts/
-│   ├── dev.sh                       # lokaler Preview-Server (Auto-Reload)
-│   └── publish.sh                   # PDF+DOCX bauen, commit, push -> live
-└── private/                         # lokale Notizen/Referenzen – NICHT committed (gitignored)
+├── src/
+│   └── Stefan_Waldherr_CV.yaml     # ← HIER den CV-Inhalt pflegen (YAML)
+├── requirements.txt                # rendercv[full]
+├── .github/workflows/rendercv.yml  # baut + deployt bei push
+└── scripts/dev.sh                  # lokaler Preview mit Auto-Reload
 ```
+
+`rendercv_output/`, `.preview/`, `_site/` werden generiert und sind gitignored.
 
 ## Lokal entwickeln
 
 ```bash
-# 1) auschecken
-git clone git@github.com:devskale/cv-stefan.git
-cd cv-stefan
-
-# 2) Preview mit Auto-Reload
-./scripts/dev.sh                 # -> http://localhost:8090
-
-# 3) index.html editieren -> Browser refresht automatisch
-
-# 4) fertig? bauen + veröffentlichen
-./scripts/publish.sh             # -> ~10s später live
+pip install -r requirements.txt        # bzw. uv tool install "rendercv[full]"
+./scripts/dev.sh                       # → http://localhost:8090
+# src/Stefan_Waldherr_CV.yaml editieren → Browser refresht automatisch
 ```
 
-## Voraussetzungen
-
-- `git` + SSH-Key für GitHub
-- `pandoc` (HTML→DOCX)
-- Google Chrome (headless PDF)
-- Node/npx für `dev.sh` (live-server)
-
-## Private Notizen / Referenzen
-
-Private Docs (Notizen, Leitfaden, Zeugnisse) liegen lokal im Ordner `private/`,
-der via `.gitignore` (**nicht** im public Repo) gehalten wird.
-So sind Referenzdokumente beim Entwickeln griffbereit, werden aber nie gepublished.
+## Veröffentlichen
 
 ```bash
-mkdir -p private        # bleibt lokal, nicht committed
+git add src/Stefan_Waldherr_CV.yaml
+git commit -m "cv: ..."
+git push                               # → Action baut & deployt automatisch
 ```
 
-## Später: Custom Domain
+## Hinweise
 
-- **`cv.skale.dev`** → CNAME auf `devskale.github.io`, dann
-  `gh api -X PUT repos/devskale/cv-stefan/pages -f cname=cv.skale.dev`
+- **Theme:** aktuell `classic` (in `src/Stefan_Waldherr_CV.yaml` unter `design:`).
+  Alternativen: classic, sb2nov, engineeringresumes, moderncv, engineeringclassic, harvard, ink, opal, ember.
+- **PDF** = das premium/theme-getreue Artefakt; die **Live-HTML** ist inhaltsgetreu (GitHub-Markdown-Styling).
+- Private Notizen/Referenzen liegen lokal in `private/` (gitignored), nicht im Repo.

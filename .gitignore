@@ -1,2 +1,6 @@
 .DS_Store
 /private
+rendercv_output/
+src/rendercv_output/
+.preview/
+_site/

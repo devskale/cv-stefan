@@ -1,0 +1,44 @@
+name: Render & Deploy CV
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install RenderCV
+        run: pip install -r requirements.txt
+      - name: Render CV (PDF + HTML + Markdown)
+        run: rendercv render src/Stefan_Waldherr_CV.yaml
+      - name: Stage site
+        run: |
+          mkdir -p _site
+          cp src/rendercv_output/*.html _site/index.html
+          cp src/rendercv_output/*.pdf  _site/Stefan-Waldherr-Lebenslauf.pdf
+          cp src/rendercv_output/*.md   _site/Lebenslauf.md 2>/dev/null || true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
