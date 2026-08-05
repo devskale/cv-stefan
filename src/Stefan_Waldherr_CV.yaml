@@ -7,27 +7,39 @@ cv:
 
   sections:
     "Berufserfahrung":
-      - company: "Ing. Stefan Waldherr – HKLS Ingenieurbüro"
-        position: "Selbstständiger Ingenieur · Inhaber & Geschäftsführung"
-        start_date: 2004-09
+      - company: "Ing. Stefan Waldherr – Ingenieurbüro für Energietechnik"
+        position: "Technisches Büro für Energietechnik · Inhaber & Geschäftsführung"
+        start_date: 2020-10
         end_date: present
         location: Frauenkirchen
         highlights:
-          - "HKLS-Planung (Heizung, Klima, Lüftung, Sanitär) und Energiekonzepte – Wärmepumpen, Solarthermie, energieeffiziente Gebäude, Klein- bis Großprojekte"
-          - "Kommunale und institutionelle Auftraggeber: Energieprojekte für Gemeinden (u. a. Kindergarten) und Pflege-/Betreuungszentren (Senecura) – Abstimmung mit Bürgermeistern, Ämtern und lokaler Politik"
-          - "Öffentlichkeitsarbeit und Bevölkerungseinbindung: Website, Blog, Hausmessen, Vorträge am WIFI, regionale Medien"
-          - "Projektabwicklung über den gesamten Lebenszyklus – inkl. Erfahrung mit Förderanträgen (Klimafonds, LEADER)"
-          - "Regionale Verwurzelung im Bezirk Neusiedl am See – aktive Vereinsmitarbeit und Netzwerke"
+          - "Beratende Ingenieurstätigkeit für HKLS und Energiekonzepte – Wärmepumpen, Solarthermie, energieeffiziente Gebäude, Klein- bis Großprojekte"
+          - "Auslegung und Installation von Solaranlagen mit E-Mobilität (Photovoltaik + Ladeinfrastruktur)"
+          - "Energieoptimierung und Ressourcenschonung – effiziente Systemauslegung zur Senkung von Energieverbrauch und Betriebskosten"
+          - "Energieprojekte für Gemeinden (u. a. Kindergärten, Pflege-/Betreuungszentren wie Senecura) – Abstimmung mit Bürgermeistern, Ämtern und lokaler Politik"
+          - "Projektabwicklung über den gesamten Lebenszyklus – inkl. Budgetverantwortung"
+          - "Förderanträge für Energietechnikprojekte: Konzeption, Einreichung und Abrechnung – kommunal und betrieblich (Klimafonds, LEADER)"
+          - "Projektmonitoring und Berichtswesen – Referenz: österreichweites Projektmonitoring für Sport Direkt"
+          - "Öffentlichkeitsarbeit und Bevölkerungsbeteiligung: Hausmessen und Workshops – Bewusstseinsbildung für Energieeffizienz und erneuerbare Energien"
+          - "Stakeholder-Management: Koordination zwischen Auftraggebern, Behörden, Fachplanern und Bevölkerung"
+      - company: "Ing. Stefan Waldherr – HKLS Ingenieurbetrieb"
+        position: "Selbstständiger HKLS-Ingenieur · Inhaber"
+        start_date: 2004-09
+        end_date: 2020-09
+        location: Frauenkirchen
+        highlights:
+          - "HKLS-Planung (Heizung, Klima, Lüftung, Sanitär) und Energiekonzepte – Wärmepumpen, Solarthermie, energieeffiziente Gebäude"
       - company: "Fa. Axima (Sulzer Infra)"
         position: "Techniker & Auftragsleiter (vormals Technischer Zeichner)"
         start_date: 1999-07
         end_date: 2004-07
         location: Wien
         highlights:
-          - "Auftragsleitung und Projektsteuerung von HKLS-Großprojekten – Budget, Termine und Qualität (Projektmanagement)"
+          - "Auftragsleitung und Projektsteuerung von HKLS-Großprojekten – Budget, Termine und Qualität"
           - "Technische Planung und Konstruktion von Heizungs-, Klima- und Lüftungsanlagen"
-          - "Koordination mit Architekten, Fachplanern, Bauherren und Behörden (Stakeholder-Management)"
+          - "Koordination mit Architekten, Fachplanern, Bauherren und Behörden"
           - "Parallele Abwicklung mehrerer Bauvorhaben – eigenverantwortlich und lösungsorientiert"
+          - "Referenzprojekt: Planung und Umsetzung der Energietechnik – T-Mobile Center St. Marx, Wien"
       - company: "Fa. Beko (Leihfirma)"
         position: "Technischer Zeichner"
         start_date: 1998-09
@@ -36,6 +48,18 @@ cv:
         highlights:
           - "Erstellung von Konstruktions- und Fertigungszeichnungen für HKLS-Anlagen"
           - "Einarbeitung in technische Normen und Planungsstandards der Gebäude- und Anlagentechnik"
+
+    "Lehrtätigkeit":
+      - institution: "WIFI Burgenland"
+        area: "HKLS-Kurs (Heizung, Klima, Lüftung, Sanitär)"
+        degree: "Vortragender"
+        start_date: 2025-01  # seit 2025
+        end_date: present
+        location: Eisenstadt
+        highlights:
+          - "Vortragende Tätigkeit im HKLS-Kurs – Vermittlung von Fachwissen in Gebäude- und Anlagetechnik"
+          - "Schwerpunkte: Wärmepumpentechnik und Energieeffizienz"
+          - "Ausbildung von Energietechnikern"
 
     "Ausbildung":
       - institution: "HTBL Pinkafeld"
@@ -53,9 +77,19 @@ cv:
         end_date: 1999-04
         location: Österreich
 
+    "Weiterbildungen & Zertifikate":
+      - "Befähigungsnachweis für die reglementierten Gewerbe Heizungstechnik und Lüftungstechnik – 2015"
+      - "Berechtigung zur Kontrolle von Kälte-, Klimaanlagen und Wärmepumpen gemäß VO (EU) 2015/2067 – 05.09.2016"
+      - "Unternehmenszertifikat für Kälte-, Klimaanlagen sowie Wärmepumpen mit fluorierten Treibhausgasen (nach Fluorierte-Treibhausgase-Gesetz / EU-F-Gase-Verordnung) – 17.10.2016"
+      - "Berechtigung nach dem OÖ Luftreinhalte- und Energietechnikgesetz zur Überprüfung von Heizungsanlagen – 2018"
+      - "Befähigungsprüfung für das reglementierte Gewerbe Ingenieurbüros (Beratende Ingenieure), Installationstechnik – 01.10.2020"
+
     "Persönlich":
+      - "Verheiratet, 2 Kinder"
       - "Österreichische Staatsbürgerschaft"
-      - "Führerschein B, C, F"
+      - "Führerschein B, C, F – eigenes Kfz vorhanden, Reisebereitschaft"
+      - "Wohnhaft in Frauenkirchen, Bezirk Neusiedl am See"
+      - "Aktive Vereinsmitgliedschaft"
 
 design:
   theme: engineeringresumes

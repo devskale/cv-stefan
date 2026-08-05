@@ -4,3 +4,6 @@ rendercv_output/
 src/rendercv_output/
 .preview/
 _site/
+__pycache__/
+*.pyc
+/unterlagen/

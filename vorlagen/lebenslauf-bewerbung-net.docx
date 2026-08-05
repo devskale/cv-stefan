@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang='de'>
+<head>
+<meta charset='utf-8'>
+<meta content='width=device-width, initial-scale=1.0, viewport-fit=cover' name='viewport'>
+<script data-cookieconsent="ignore" type="a2be6310171e84a4c366b9f7-text/javascript">
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+
+        dataLayer.push(arguments);
+
+    }
+
+    gtag("consent", "default", {
+
+        ad_storage: "denied",
+
+        analytics_storage: "denied",
+
+        functionality_storage: "denied",
+
+        personalization_storage: "denied",
+
+        security_storage: "granted",
+
+        wait_for_update: 500,
+
+    });
+
+    gtag("set", "ads_data_redaction", true);
+
+</script>
+
+    <!-- Google Tag Manager -->
+    <script type="a2be6310171e84a4c366b9f7-text/javascript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-MQD5QQ');</script>
+    <!-- End Google Tag Manager -->
+
+<title>404 - Seite nicht gefunden</title>
+<meta content='404 - Seite nicht gefunden' name='description'>
+<meta content='404 - Seite nicht gefunden' property='og:title'>
+<meta content='404 - Seite nicht gefunden' property='og:description'>
+<meta content='noindex, nofollow' name='robots'>
+
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="XI9zKQ4uEze9+QUrvnm+66nbcbzBsxsEmt4zAwsfBrekkrjK60qoUw/R5N3gwX3M1STKhTRFu+2/4q/EmSvARw==" />
+<link rel="stylesheet" media="all" href="https://bewerbung.net/assets/frontend-5b1d6b79b9b3af5b6c4e2de4b7f6ad89de8cbdf60e24c0407ef1ee73ed4b8966.css" />
+<link rel="preload" href="https://bewerbung.net/assets/work_sans/work_sans_regular-0722bb0d5edcf4fb717368a9a68a5a6ad5593ba379aef7b98e21f9943f93f9aa.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://bewerbung.net/assets/work_sans/work_sans_medium-956009e437876c4dce14440c16dedf93483fe7cf541d13844880e7f53d2be798.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://bewerbung.net/assets/work_sans/work_sans_bold-e911c23601f92699a0036b66f21ff9d6c8cccdd0cd754ea6246f93f28bae569a.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://bewerbung.net/assets/ibarra_real_nova/ibarra_real_nova_semibold-827c48e10070b85476baeb1eef403a1fd30187ceef4f4d53b83620e86a7eb386.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://bewerbung.net/assets/font-awesome/fa-solid-900-e6364bd3454f3d0627d6db78864bfb606240fe7a35a473940b97efc31047bd8b.ttf" as="font" type="font/ttf" crossorigin="anonymous">
+<link rel="preload" href="https://bewerbung.net/assets/ibarra_real_nova/ibarra_real_nova_bold-7c13af50fe5c2cdbf6344c48c98501f546ce5cceba54c79cb44e23b4cb5e4f16.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<meta content='IE=9' http-equiv='X-UA-Compatible'>
+<link rel="shortcut icon" type="image/x-icon" href="https://bewerbung.net/assets/favicon/favicon-16x16-5d31e3df9a6050e2f55a9bac3b09d065ca996f9624ca0f23f720a71cc9dc7c46.png" />
+<script async crossorigin='anonymous' src='https://die-bewerbungsschreiber.app.baqend.com/v1/speedkit/install.js' type="a2be6310171e84a4c366b9f7-text/javascript"></script>
+</head>
+<body data-environment='production'>
+<script src="https://bewerbung.net/packs/js/priority-1145eb6407742682abf9.js" type="a2be6310171e84a4c366b9f7-text/javascript"></script>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQD5QQ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+<div id='full-height-body'>
+<header class='header'>
+<div class='header__wrapper'>
+<div class='header__trusted-elements-wrapper'>
+<div class='header__trusted-elements-container'>
+<a class="header__branding header__branding--desktop" aria-label="Bewerbung.net – Startseite" href="/"><img alt="" src="https://bewerbung.net/assets/frontpage/bn-logo-7c2fa2a74ec8d855fefe59366fc83c61e4a1ddd9512a87a9d4f9f098ac388f40.svg" />
+</a><div class='header__trusted-elements'>
+<a rel="" target="_self" href="https://bewerbung.net/bewerbungsvorlagen"><div class='header__trusted-element'>
+<img class="header__trusted-icon" alt="" src="https://bewerbung.net/assets/header/usp_haekchen-2c02b41f5e844dcb6113215c384ffe05177324d516aab2fd9d7778fec13deff4.svg" />
+Vorlagen für deine Bewerbung
+</div>
+</a><a rel="" target="_self" href="https://shop.bewerbung.net/collections/professionelle-bewerbungsvorlagen-designs?utm_campaign=BNS&amp;utm_content=usp&amp;utm_medium=ownreferral&amp;utm_source=BN"><div class='header__trusted-element'>
+<img class="header__trusted-icon" alt="" src="https://bewerbung.net/assets/header/usp_haekchen-2c02b41f5e844dcb6113215c384ffe05177324d516aab2fd9d7778fec13deff4.svg" />
+Profi-Bewerbungsdesigns ab 15,95€
+</div>
+</a><a rel="" target="_self" href="https://bewerbung.net/lebenslauf-muster-vorlagen"><div class='header__trusted-element'>
+<img class="header__trusted-icon" alt="" src="https://bewerbung.net/assets/header/usp_haekchen-2c02b41f5e844dcb6113215c384ffe05177324d516aab2fd9d7778fec13deff4.svg" />
+Lebenslauf Vorlagen &amp; Muster
+</div>
+</a></div>
+</div>
+</div>
+</div>
+
+<div class='header__branding-container'>
+<div class='header__branding-container-buttons-container'>
+<a class="header__branding header__branding--mobile" aria-label="Bewerbung.net – Startseite" href="/"><img alt="" src="https://bewerbung.net/assets/frontpage/bn-logo-7c2fa2a74ec8d855fefe59366fc83c61e4a1ddd9512a87a9d4f9f098ac388f40.svg" />
+</a><a class="button__main button--small header__button" rel="nofollow" href="https://www.bewerbung2go.de/erstellen/onepage/cover-letter/Standard/modern?ca=BN_button_navi">Kostenloser Bewerbungsgenerator
+</a><form class="header__search-form" role="search" action="/searches" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="&#x2713;" />
+<div class='textfield'>
+<input type="text" name="search" id="search" class="header__form-field" placeholder="Suchbegriff" />
+</div>
+<button type="submit" class="button__form-search" aria-label="Suchen"><i aria-hidden class='fa fa-search'></i>
+</button></form>
+
+
+</div>
+<button aria-expanded='false' aria-haspopup='' aria-label='Menü umschalten' class='nav-burger js-toggle-mobile-menu'></button>
+</div>
+<div class='container'>
+<nav class='nav'>
+<ul class='nav__container'>
+<li class='nav__button'>
+<a class="button__main button--small" href="https://www.bewerbung2go.de/erstellen/onepage/cover-letter/Standard/modern?ca=BN_button_navi">Kostenloser Bewerbungsgenerator
+</a></li>
+<li>
+<button aria-expanded='false' class='nav__item nav__main-link nav__main-link--with-icon js-open-navigation'>
+Bewerbungsvorlagen [Word, OpenOffice, PDF]
+<i aria-hidden='true' class='fa fa-chevron-down'></i>
+</button>
+<div class='nav__first-sub-menu'>
+<button aria-label='Navigationskategorie schließen' class='js-close-navigation nav__close nav__close--cross'></button>
+<button aria-label='Zurück zu Bewerbungsvorlagen [Word, OpenOffice, PDF]' class='js-close-navigation nav__close nav__close--text'>
+Bewerbungsvorlagen [Word, OpenOffice, PDF]
+</button>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Bewerbungsvorlagen</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Bewerbungsvorlagen</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Bewerbungsvorlagen' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsvorlagen">Bewerbungsvorlagen</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsvorlage-word">Bewerbungsvorlage Word</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsvorlage-open-office">Bewerbungsvorlage OpenOffice</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsvorlage-schueler">Bewerbungsvorlage Schüler</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/vorlage-anschreiben-2026">36 Anschreiben Vorlagen</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Lebenslauf Vorlagen</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Lebenslauf Vorlagen</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Lebenslauf Vorlagen' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-muster-vorlagen">Lebenslauf Vorlagen &amp; Muster</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/vorlage-lebenslauf-word">Lebenslauf Vorlage Word</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/vorlage-lebenslauf-open-office">Lebenslauf Vorlage OpenOffice</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-schueler">Lebenslauf Vorlagen für Schüler</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-vorlage-2026">Lebenslauf Vorlage 2026</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Weitere Vorlagen</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Weitere Vorlagen</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Weitere Vorlagen' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/deckblatt-bewerbung">Deckblatt Vorlagen</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="https://shop.bewerbung.net/professionelle-bewerbungsvorlagen-designs/?utm_source=BN&amp;utm_medium=ownreferral&amp;utm_campaign=BNS&amp;utm_content=mega-menue-designs">Professionelle Bewerbungsdesigns</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="https://generator.bewerbung.net/?utm_source=BN&amp;utm_medium=ownreferral&amp;utm_campaign=BN-hauptnavi&amp;utm_content=link-kostenloser-bewerbungsgenerator">Kostenloser Bewerbungsgenerator</a>
+</li>
+</ul>
+</div>
+</div>
+</li>
+<li>
+<button aria-expanded='false' class='nav__item nav__main-link nav__main-link--with-icon js-open-navigation'>
+Bewerbungstipps
+<i aria-hidden='true' class='fa fa-chevron-down'></i>
+</button>
+<div class='nav__first-sub-menu'>
+<button aria-label='Navigationskategorie schließen' class='js-close-navigation nav__close nav__close--cross'></button>
+<button aria-label='Zurück zu Bewerbungstipps' class='js-close-navigation nav__close nav__close--text'>
+Bewerbungstipps
+</button>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Inhalt</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Inhalt</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Inhalt' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsschreiben">Bewerbungsschreiben</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/schlusssatz-bewerbung">Schlusssatz der Bewerbung</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbung-2026">Bewerbung 2026</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Varianten</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Varianten</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Varianten' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/initiativbewerbung">Initiativbewerbung</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/motivationsschreiben">Motivationsschreiben</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/cover-letter">Englischer Cover Letter</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Weitere Tipps</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Weitere Tipps</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Weitere Tipps' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungsunterlagen">Bewerbungsunterlagen</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbung-praktikum">Bewerbung für ein Praktikum</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/berufe">Tipps für Berufe</a>
+</li>
+</ul>
+</div>
+</div>
+</li>
+<li>
+<button aria-expanded='false' class='nav__item nav__main-link nav__main-link--with-icon js-open-navigation'>
+Lebenslauf Tipps
+<i aria-hidden='true' class='fa fa-chevron-down'></i>
+</button>
+<div class='nav__first-sub-menu'>
+<button aria-label='Navigationskategorie schließen' class='js-close-navigation nav__close nav__close--cross'></button>
+<button aria-label='Zurück zu Lebenslauf Tipps' class='js-close-navigation nav__close nav__close--text'>
+Lebenslauf Tipps
+</button>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Inhalt</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Inhalt</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Inhalt' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf">Lebenslauf</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/berufserfahrung">Berufserfahrung</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/sprachkenntnisse-lebenslauf">Sprachkenntnisse im Lebenslauf</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Varianten</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Varianten</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Varianten' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/tabellarischer-lebenslauf">Tabellarischer Lebenslauf</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-englisch">Englischer Lebenslauf</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="https://bewerbung.net/cv">Curriculum Vitae (CV)</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-schueler">Lebenslauf für Schüler</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Weitere Tipps</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Weitere Tipps</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Weitere Tipps' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/edv-kenntnisse">EDV-Kenntnisse im Lebenslauf</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/cv-lebenslauf-parsing">CV-Parsing</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/lebenslauf-online-erstellen">Lebenslauf online erstellen</a>
+</li>
+</ul>
+</div>
+</div>
+</li>
+<li>
+<button aria-expanded='false' class='nav__item nav__main-link nav__main-link--with-icon js-open-navigation'>
+Weitere Tipps
+<i aria-hidden='true' class='fa fa-chevron-down'></i>
+</button>
+<div class='nav__first-sub-menu'>
+<button aria-label='Navigationskategorie schließen' class='js-close-navigation nav__close nav__close--cross'></button>
+<button aria-label='Zurück zu Weitere Tipps' class='js-close-navigation nav__close nav__close--text'>
+Weitere Tipps
+</button>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Professionelle Hilfe</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Professionelle Hilfe</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Professionelle Hilfe' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbung-schreiben-lassen">Bewerbung schreiben lassen</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbungshilfe">Bewerbungshilfe</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="https://bewerbung.net/die-bewerbungsschreiber">Die Bewerbungsschreiber</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="https://bewerbung.net/ghostwriter-bewerbung">Ghostwriter-Bewerbung</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Karrieretipps</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Karrieretipps</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Karrieretipps' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/xing">XING</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/linkedin">LinkedIn</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/vorstellungsgespraech">Vorstellungsgespräch</a>
+</li>
+</ul>
+</div>
+<div class='nav__item-container'>
+<p aria-hidden='true' class='nav__open-sub-menu nav__open-sub-menu--desktop'>
+<span class='nav__sub-title'>
+<span>Weitere Dokumente</span>
+</span>
+</p>
+<button aria-expanded='false' class='nav__open-sub-menu nav__open-sub-menu--mobile js-open-submenu'>
+<span class='nav__sub-title'>
+<span>Weitere Dokumente</span>
+<span aria-hidden='true' class='nav__main-link--play-icon'></span>
+</span>
+</button>
+<ul aria-label='Weitere Dokumente' class='nav__second-sub-menu js-submenu'>
+<li>
+<a class="nav__second-sub-nav-item" href="/arbeitszeugnis">Arbeitszeugnis</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/bewerbung-anlagen">Anlagen der Bewerbung</a>
+</li>
+<li>
+<a class="nav__second-sub-nav-item" href="/kuendigungsschreiben">Kündigungsschreiben</a>
+</li>
+</ul>
+</div>
+</div>
+</li>
+</ul>
+</nav>
+</div>
+
+</header>
+<main>
+
+<section class='teazer'>
+<div class='container'>
+<img class="teazer__image teazer__image--with-overlay" alt="404.png" loading="lazy" src="https://bewerbung.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ0VhIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--64be95ab226b05042251e4fba8e5fb70ec45b164/404.png" />
+
+<div class='teazer__text-container teazer__text-container--content-page'>
+<h1 class='headline__extra-large headline--light'>404 - Seite nicht gefunden</h1>
+<div class='teazer__text text text--big text--light'>
+Diese Seite existiert leider nicht.
+</div>
+</div>
+
+
+</div>
+
+</section>
+
+<div class='pages-container'>
+<section class='content-container'>
+</section>
+</div>
+
+
+
+</main>
+<div class='ad-container ad-container--mobile'>
+<a id="ad-mobile-button" class="button__main ad-container__button" rel="nofollow" aria-label="Werbung: In 5 Minuten zur perfekten Bewerbung. Kostenloser Generator für Bewerbung, Lebenslauf und Anschreiben – Jetzt erstellen" href="https://www.bewerbung2go.de/erstellen/onepage/vita/Standard/design9v01?ca=BN_werbebanner_mobile_button">Kostenloser
+<br>
+Bewerbungsgenerator
+</a></div>
+<footer>
+<section class='top-footer'>
+<div class='container'>
+<img class="top-footer__logo" alt="Logo" loading="lazy" src="https://bewerbung.net/assets/frontpage/bn-logo-subline-a48b38683beb354e1ec59d68c6fc5601b3d80537266c0cd9ec8cf970651ddcac.svg" />
+<div class='top-footer__content-wrapper'>
+<div>
+<h3 class='top-footer__claim'>
+Bewerbung.net – Tipps rund um Bewerbung &amp; Lebenslauf
+</h3>
+<div class='text'>
+<p>Hier machen wir dich mit unserem Bewerbungswissen zu Anschreiben, Lebenslauf und Vorstellungsgespräch fit für deine Bewerbung – egal ob du gerade ins Berufsleben einsteigst oder schon Erfahrung gesammelt hast.</p>
+</div>
+</div>
+<ul class='top-footer__list'>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/bewerbungsschreiben">Bewerbungsschreiben</a>
+</li>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/lebenslauf">Lebenslauf</a>
+</li>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/bewerbungsvorlagen">Bewerbungsvorlagen</a>
+</li>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/lebenslauf-muster-vorlagen">Lebenslauf Vorlagen</a>
+</li>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/deckblatt-bewerbung">Deckblatt</a>
+</li>
+<li class='top-footer__list-item'>
+<a class="top-footer__link" href="/ueber-uns">Über Uns</a>
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<div class='bottom-footer'>
+<div class='container'>
+<div class='bottom-footer__content'>
+<div class='bottom-footer__logo-text'>
+<img alt="Logo der Stadt Bochum" class="bottom-footer__logo" loading="lazy" src="https://bewerbung.net/assets/shared/icons/bo_logo-cb703f8a918e543878974c785b9203db84f6601f4bfd9bd46ec3964854c2ebd9.svg" />
+<span class='bottom-footer__copyright'>
+© 2026 webschmiede GmbH
+</span>
+</div>
+<p class='bottom-footer__text'>Made with 💙 in Bochum</p>
+<p class='bottom-footer__text'>
+<a class="bottom-footer__link" href="/impressum">Impressum</a>
+|
+<a class="bottom-footer__link" href="/datenschutzerklaerung">Datenschutz</a>
+</p>
+<div class="pe-richsnippets"></div>
+<script type="a2be6310171e84a4c366b9f7-text/javascript" src="https://www.provenexpert.com/widget/richsnippet.js?u=2NwZkRQp5Zao5pmAmtGZ5VKZ0pGZ5tGB&v=2" async></script>
+
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+<div aria-live='polite' class='download-toast' id='js-download-toast' role='status'></div>
+<script src="https://bewerbung.net/packs/js/frontend-158343b096bd481052e4.js" type="a2be6310171e84a4c366b9f7-text/javascript"></script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="a2be6310171e84a4c366b9f7-|49" defer></script></body>
+</html>
